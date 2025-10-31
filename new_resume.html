@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bandla Venkata Pavan Kumar — Resume</title>
+  <style>
+    :root{
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      --accent:#0b6cff;
+      --muted:#6b7280;
+      --text:#0f1724;
+      --glass: rgba(11,108,255,0.08);
+      --max-width:900px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,var(--bg),#eef2f7 60%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:32px 16px;
+      display:flex;
+      justify-content:center;
+      font-size:15px;
+      line-height:1.45;
+    }
+
+    .container{
+      width:100%;
+      max-width:var(--max-width);
+      background:var(--card);
+      border-radius:14px;
+      box-shadow:0 8px 30px rgba(15,23,36,0.08);
+      overflow:hidden;
+      display:grid;
+      grid-template-columns: 1fr 340px;
+      gap:0;
+    }
+
+    /* header */
+    header{
+      grid-column:1/-1;
+      padding:28px 32px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      border-bottom:1px solid #e6edf6;
+      gap:16px;
+    }
+    .name-block{
+      display:flex;
+      flex-direction:column;
+      gap:6px;
+    }
+    h1{
+      margin:0;
+      font-size:20px;
+      letter-spacing:0.2px;
+    }
+    .sub{
+      color:var(--muted);
+      font-size:13px;
+    }
+    .contact{
+      text-align:right;
+      font-size:13px;
+      color:var(--muted);
+    }
+    .contact a{ color:var(--muted); text-decoration:none; }
+
+    /* main layout */
+    main{
+      padding:28px 32px;
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:24px;
+      align-items:start;
+    }
+
+    /* left column content */
+    .left{
+      padding-right:8px;
+    }
+    .section{
+      margin-bottom:18px;
+    }
+    .section h2{
+      margin:0 0 10px 0;
+      font-size:14px;
+      text-transform:uppercase;
+      color:var(--accent);
+      letter-spacing:0.9px;
+    }
+    p.objective{
+      margin:0;
+      color:var(--text);
+    }
+
+    .education-item, .experience-item, .project-item{
+      margin-bottom:12px;
+    }
+    .role{
+      font-weight:600;
+      color:#0b1b3a;
+      margin-bottom:4px;
+    }
+    .muted{
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    /* skills */
+    .skills-grid{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+    }
+    .skill{
+      background:var(--glass);
+      color:var(--accent);
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:13px;
+      white-space:nowrap;
+    }
+
+    /* right column */
+    .right{
+      padding-left:8px;
+      border-left:1px solid #eef4fb;
+    }
+    .card{
+      background:#fbfdff;
+      padding:14px;
+      border-radius:10px;
+      margin-bottom:12px;
+      box-shadow:0 1px 0 rgba(11,108,255,0.03);
+    }
+
+    .links a{
+      display:block;
+      color:var(--accent);
+      text-decoration:none;
+      margin-bottom:6px;
+      font-size:14px;
+    }
+
+    ul{
+      padding-left:18px;
+      margin:6px 0;
+    }
+
+    footer{
+      grid-column:1/-1;
+      padding:18px 32px;
+      font-size:13px;
+      color:var(--muted);
+      border-top:1px solid #eef2f7;
+      display:flex;
+      justify-content:space-between;
+      gap:16px;
+      align-items:center;
+    }
+
+    /* responsive */
+    @media (max-width:880px){
+      .container{ grid-template-columns:1fr; }
+      main{ grid-template-columns:1fr; }
+      .right{ border-left: none; padding-left:0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="document" aria-label="Resume: Bandla Venkata Pavan Kumar">
+    <header>
+      <div class="name-block">
+        <h1>Bandla Venkata Pavan Kumar</h1>
+        <div class="sub">Associate System Engineer • Entry-level Full Stack Developer (transitioning from ECE)</div>
+      </div>
+
+      <div class="contact" aria-hidden="false">
+        <div>📞 +91 63010 14988</div>
+        <div>✉️ <a href="mailto:bandlapavan20@gmail.com">bandlapavan20@gmail.com</a></div>
+        <div class="sub">
+          <a href="https://www.linkedin.com/in/bandla-venkata-pavan-kumar-9620ba382/" target="_blank" rel="noopener">LinkedIn</a> ·
+          <a href="https://github.com/pavankumarbandla" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- LEFT COLUMN -->
+      <section class="left" aria-label="Main resume content">
+        <div class="section">
+          <h2>Career Objective</h2>
+          <p class="objective">
+            Passionate and motivated Electronics and Communication Engineering graduate transitioning into the IT field, aspiring to join a dynamic team as an Associate System Engineer.
+            Eager to contribute to innovative software solutions, collaborate with cross-functional teams, and continuously learn emerging technologies to drive organizational success.
+          </p>
+        </div>
+
+        <div class="section">
+          <h2>Education</h2>
+          <div class="education-item">
+            <div class="role">B.Tech in Electronics & Communication Engineering</div>
+            <div class="muted">Kallam Haranadhareddy Institute of Technology, Guntur — Graduated 2025 · CGPA: 7.51/10</div>
+          </div>
+          <div class="education-item">
+            <div class="role">Intermediate (MPC)</div>
+            <div class="muted">Sri Pratibha Jr. College, Pernamitta — 2019–2021 · Percentage: 88%</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Experience</h2>
+          <div class="experience-item">
+            <div class="role">Python Full-Stack Development Intern — Codegnan</div>
+            <div class="muted">July 2025 – September 2025</div>
+            <ul>
+              <li>Developed and maintained web applications using Python and Django.</li>
+              <li>Collaborated on front-end and back-end tasks and implemented REST APIs and database integration.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Projects</h2>
+
+          <div class="project-item">
+            <div class="role">IoT-Based Health Monitoring System</div>
+            <div class="muted">Real-time IoT project</div>
+            <p>Built a system to track heart rate, temperature, and SpO₂ using sensors, with data visualization and alerts for abnormal readings to support proactive healthcare.</p>
+            <p><a href="https://github.com/BandlaVenkataPavanKumar/Iot-Based-Health-Monitoring-System?tab=readme-ov-file" target="_blank" rel="noopener">Project link (GitHub)</a></p>
+          </div>
+
+          <div class="project-item">
+            <div class="role">Dictionary Web App</div>
+            <div class="muted">Responsive front-end project</div>
+            <p>Responsive dictionary app using HTML, CSS, JavaScript and a public dictionary API to fetch definitions, audio pronunciations, and theme customization.</p>
+            <p><a href="https://wordmeaninng.netlify.app/" target="_blank" rel="noopener">Live demo</a></p>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Extra-Curricular</h2>
+          <ul>
+            <li>Led a social service project helping farmers detect plant diseases; coordinated a team of 4 and designed the user interface.</li>
+            <li>Active member of college tech club; participated in hackathons and coding competitions.</li>
+            <li>Completed virtual internships and certifications in Android, AI/ML, and AWS Cloud.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- RIGHT COLUMN -->
+      <aside class="right" aria-label="Sidebar with skills and links">
+        <div class="card">
+          <h2>Skills</h2>
+          <div class="skills-grid" role="list">
+            <span class="skill">Python</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">Bootstrap</span>
+            <span class="skill">Django</span>
+            <span class="skill">Flask</span>
+            <span class="skill">NumPy</span>
+            <span class="skill">Pandas</span>
+            <span class="skill">MySQL</span>
+            <span class="skill">SQLite</span>
+            <span class="skill">Git / GitHub</span>
+            <span class="skill">VS Code</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Certifications</h2>
+          <ul>
+            <li>Google Android Developer Virtual Internship</li>
+            <li>Google AI-ML Virtual Internship</li>
+            <li>AWS Cloud Virtual Internship (Eduskills)</li>
+            <li>Salesforce Trailhead – CRM Basics / Admin Beginner</li>
+            <li>Data Structures, MySQL (Great Learning)</li>
+          </ul>
+        </div>
+
+        <div class="card links">
+          <h2>Links</h2>
+          <a href="mailto:bandlapavan20@gmail.com" target="_blank" rel="noopener">bandlapavan20@gmail.com</a>
+          <a href="https://www.linkedin.com/in/bandla-venkata-pavan-kumar-9620ba382/" target="_blank" rel="noopener">LinkedIn Profile</a>
+          <a href="https://github.com/pavankumarbandla" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/BandlaVenkataPavanKumar/Iot-Based-Health-Monitoring-System?tab=readme-ov-file" target="_blank" rel="noopener">IoT Project Repo</a>
+          <a href="https://wordmeaninng.netlify.app/" target="_blank" rel="noopener">Dictionary Demo</a>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div>Bandla Venkata Pavan Kumar — Electronics & Communication Engineering Graduate</div>
+      <div>Last updated: Oct 29, 2025</div>
+    </footer>
+  </div>
+</body>
+</html>
